@@ -1,4 +1,5 @@
 ## IPS File Format
+_converted from HTML at [IPS File Format](https://zerosoft.zophar.net/ips.php)_
 
 ### IPS specifications.
 
@@ -64,5 +65,3 @@ For peoples using low level languages a little bytes-swapping is needed to make 
 Real simple once someone has hacked the format for you, isn't it?
 
 **[Z.e.r.o](mailto:z.e.r.o@softhome.net)**
-
-_converted from HTML at [IPS File Format](https://zerosoft.zophar.net/ips.php)_
