@@ -208,3 +208,17 @@ existing FILE_ID area, because it is located after the PATCH DATA!
 
 @END_FILEID
 ```
+
+## file_id.diz
+
+_copied `pdx-ppf3.zip/file_id.diz` from [Romhacking.net - Utilities - PPF](https://www.romhacking.net/utilities/353/)_
+
+```
+  ________/\________  /\_____  ________ ____
+  \_____  \ \_____  \/  \___ \/    \   |   / 
+    /  ___/| \|  /  /  | \ |  \  |  \     /  
+ Mb/   |   _  \  \  \  _  \    \    /     \  
+  /    |___|   \_|\__\_|   \___/___/___|   \ 
+ /_____|---|____\------|____\-PRESENTS-|____\
+ PPF3.0 FULL DISTRIBUTION [SRC/WIN/LINUX/MAC]
+```
